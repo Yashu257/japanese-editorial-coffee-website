@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Custom smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Serif font for headings */
+.font-serif {
+  font-family: 'Noto Serif JP', 'Crimson Text', Georgia, serif;
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 1s ease-out;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Transition utilities */
+.transition-1000 {
+  transition-duration: 1000ms;
+}
+
+.transition-1500 {
+  transition-duration: 1500ms;
+}
+
+.transition-2000 {
+  transition-duration: 2000ms;
+}
+
+/* Custom shadows */
+.shadow-warm {
+  box-shadow: 0 10px 40px rgba(61, 48, 38, 0.1);
+}
+
+/* Selection color */
+::selection {
+  background-color: #d4a574;
+  color: white;
+}
